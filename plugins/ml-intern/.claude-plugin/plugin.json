@@ -18,8 +18,5 @@
     "transformers"
   ],
   "homepage": "https://github.com/NeuralNoble/ml-intern-claude-plugin",
-  "repository": {
-    "type": "git",
-    "url": "https://github.com/NeuralNoble/ml-intern-claude-plugin"
-  }
+  "repository": "https://github.com/NeuralNoble/ml-intern-claude-plugin"
 }
