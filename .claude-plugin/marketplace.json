@@ -1,0 +1,30 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "ml-intern-marketplace",
+  "description": "ML engineering tools for Claude Code: a literature-first playbook and research sub-agent for working with the Hugging Face ecosystem (training, fine-tuning, HF Jobs, dataset prep, model evaluation).",
+  "owner": {
+    "name": "amananand"
+  },
+  "plugins": [
+    {
+      "name": "ml-intern",
+      "description": "ML engineering assistant for Hugging Face — opt-in playbook, research sub-agent, and HF MCP integration. Activates only when the user explicitly invokes 'ml-intern' by name. Encodes the v3 system prompt: literature-first workflow, dataset-format requirements per training method, hardware sizing, pre-flight checklists, and error-recovery rules.",
+      "category": "development",
+      "source": "./plugins/ml-intern",
+      "version": "0.1.0",
+      "tags": [
+        "huggingface",
+        "ml",
+        "machine-learning",
+        "training",
+        "fine-tuning",
+        "hf-jobs",
+        "trl"
+      ],
+      "homepage": "https://github.com/NeuralNoble/ml-intern-claude-plugin",
+      "author": {
+        "name": "amananand"
+      }
+    }
+  ]
+}

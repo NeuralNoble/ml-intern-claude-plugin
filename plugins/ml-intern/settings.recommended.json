@@ -1,0 +1,43 @@
+{
+  "permissions": {
+    "ask": [
+      "mcp__hf-mcp-server__hf_jobs",
+      "mcp__hf-mcp-server__create_repo",
+      "mcp__hf-mcp-server__dynamic_space",
+      "Bash(hf jobs run:*)",
+      "Bash(hf jobs cancel:*)",
+      "Bash(hf upload:*)",
+      "Bash(hf repo create:*)",
+      "Bash(hf repo delete:*)",
+      "Bash(huggingface-cli upload:*)",
+      "Bash(huggingface-cli repo create:*)",
+      "Bash(huggingface-cli repo delete:*)"
+    ],
+    "allow": [
+      "mcp__hf-mcp-server__hf_doc_search",
+      "mcp__hf-mcp-server__hf_doc_fetch",
+      "mcp__hf-mcp-server__hub_repo_details",
+      "mcp__hf-mcp-server__hub_repo_search",
+      "mcp__hf-mcp-server__hf_hub_query",
+      "mcp__hf-mcp-server__paper_search",
+      "mcp__hf-mcp-server__space_search",
+      "mcp__hf-mcp-server__hf_whoami",
+      "Bash(hf jobs ps:*)",
+      "Bash(hf jobs logs:*)",
+      "Bash(hf jobs inspect:*)",
+      "Bash(hf download:*)",
+      "Bash(hf whoami)",
+      "Bash(huggingface-cli whoami)",
+      "Bash(huggingface-cli download:*)",
+      "Bash(gh search code:*)",
+      "Bash(gh search repos:*)",
+      "Bash(gh api repos/huggingface/*)",
+      "Bash(gh repo view huggingface/*)",
+      "Bash(uv run --with datasets python:*)",
+      "Bash(uv run --with 'datasets,pandas' python:*)",
+      "Bash(curl -s https://huggingface.co/*)",
+      "Bash(curl -s https://api.semanticscholar.org/*)",
+      "Bash(curl -s https://arxiv.org/*)"
+    ]
+  }
+}

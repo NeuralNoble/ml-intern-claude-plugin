@@ -1,0 +1,25 @@
+{
+  "name": "ml-intern",
+  "version": "0.1.0",
+  "description": "ML engineering assistant for the Hugging Face ecosystem — encodes a literature-first workflow, dataset-format requirements, hardware sizing, pre-flight checklists, and error-recovery rules. Ports the v3 system prompt and research sub-agent from the ml-intern repo (huggingface/ml-intern) into a Claude Code skill + sub-agent. Uses Hugging Face's hosted MCP server for Hub access.",
+  "author": {
+    "name": "amananand",
+    "url": "https://github.com/NeuralNoble"
+  },
+  "license": "MIT",
+  "keywords": [
+    "huggingface",
+    "ml",
+    "machine-learning",
+    "training",
+    "fine-tuning",
+    "hf-jobs",
+    "trl",
+    "transformers"
+  ],
+  "homepage": "https://github.com/NeuralNoble/ml-intern-claude-plugin",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/NeuralNoble/ml-intern-claude-plugin"
+  }
+}
